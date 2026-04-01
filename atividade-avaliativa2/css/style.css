@@ -1,0 +1,41 @@
+body{
+    background-color: #abd7e9
+}
+titulo{
+    height: 150px;
+    border-radius: 13px;
+    text-decoration: nome;
+    text-transform: uppercase;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #053a8a;
+    padding: 10px;
+    box-sizing: border-box;
+}
+#emprego {
+    background: #053a8a;
+    color: #0e0000;
+    border: #0e0000 5px solid ;
+}
+form{
+    margin: 13px;
+    padding: 13px;
+    border: 1px solid #053a8a;
+    border-radius: 7px;
+}
+.mensagem textarea{
+    color: #053a8a;
+}
+button{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    text-transform: uppercase;
+    max-width: 0;
+    background: #053a8a;
+    padding: 7px 11px;
+}
+
+h1,
+p {
+display : grid;
+justify-items: center;
+}
